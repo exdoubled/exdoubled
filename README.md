@@ -15,11 +15,11 @@ My Blog👉 https://knd0210.xyz/
 
 &nbsp;**Latest Blog Posts**
 <!-- BLOG-POST-LIST:START -->
+- [操作系统](https://exdoubled.github.io/courses/operating-systems/)
+- [信息系统安全](https://exdoubled.github.io/courses/information-security/)
+- [强网杯量子赛道赛后复盘](https://exdoubled.github.io/misc/lab4/)
+- [安全攻防综合实验](https://exdoubled.github.io/courses/security-labs/)
 - [ret2resolver](https://exdoubled.github.io/misc/lab3/)
-- [Reverse题记](https://exdoubled.github.io/reverse/ReverseCTF/)
-- [代数结构与数理逻辑学习笔记8](https://exdoubled.github.io/lssx/ls18/)
-- [代数结构与数理逻辑学习笔记7](https://exdoubled.github.io/lssx/ls17/)
-- [代数结构与数理逻辑学习笔记6](https://exdoubled.github.io/lssx/ls16/)
 <!-- BLOG-POST-LIST:END -->
 
 
