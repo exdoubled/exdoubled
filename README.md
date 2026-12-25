@@ -17,9 +17,9 @@ My Blog👉 https://knd0210.xyz/
 <!-- BLOG-POST-LIST:START -->
 - [安全攻防综合实验](https://knd0210.xyz/courses/security-labs/)
 - [操作系统](https://knd0210.xyz/courses/operating-systems/)
+- [概率论与数理统计](https://knd0210.xyz/courses/probability-statistics/)
 - [信息系统安全](https://knd0210.xyz/courses/information-security/)
 - [强网杯量子赛道赛后复盘](https://knd0210.xyz/misc/lab4/)
-- [ret2resolver](https://knd0210.xyz/misc/lab3/)
 <!-- BLOG-POST-LIST:END -->
 
 
